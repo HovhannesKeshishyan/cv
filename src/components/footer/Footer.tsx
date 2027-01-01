@@ -1,6 +1,7 @@
 import type {FC} from "react";
 import styles from "./Footer.module.scss";
 import {SOCIAL_LINKS} from "@/data/scial-links";
+import {CurrentYear} from "@/components/footer/current-year/CurrentYear";
 
 export const Footer: FC = () => {
     return (
@@ -24,7 +25,7 @@ export const Footer: FC = () => {
             </div>
             <div className={`${styles.footerRow} ${styles.footerRow2}`}>
                 <a href="/hovhannes_keshishyan.pdf" download className={styles.downloadPDF}>Download PDF</a>
-                <span>© {new Date().getFullYear()}</span>
+                <span>© <CurrentYear buildYear={new Date().getFullYear()}/></span>
             </div>
         </footer>
     )
